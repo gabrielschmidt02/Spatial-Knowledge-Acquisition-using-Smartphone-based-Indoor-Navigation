@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-75.5868 -7.6941 -56.8496 -63.6755 -0.9378 -50.4293" area="24" targetId="adabb4e54dad46e3ad9809d3983b388f" name="raum357" pathAuthoring="adabb4e54dad46e3ad9809d3983b388f_authoring.glb" pathOcclusion="adabb4e54dad46e3ad9809d3983b388f_occlusion.3dt" pathNavMesh="adabb4e54dad46e3ad9809d3983b388f_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-82.7356 -9.0670 -80.2936 -66.5373 -0.2572 -57.7923" area="47" targetId="ce54b7c06f044b33bef886de48727122" name="cowprkimhspace1" pathAuthoring="ce54b7c06f044b33bef886de48727122_authoring.glb" pathOcclusion="ce54b7c06f044b33bef886de48727122_occlusion.3dt" pathNavMesh="ce54b7c06f044b33bef886de48727122_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

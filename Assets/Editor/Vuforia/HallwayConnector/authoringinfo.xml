@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-15.4599 -7.0369 -20.3338 3.4292 -0.3460 -6.7402" area="38" targetId="4b6f65ffcc9549e3ad5e4dd3f5902aba" name="HallwayConnector" pathAuthoring="4b6f65ffcc9549e3ad5e4dd3f5902aba_authoring.glb" pathOcclusion="4b6f65ffcc9549e3ad5e4dd3f5902aba_occlusion.3dt" pathNavMesh="4b6f65ffcc9549e3ad5e4dd3f5902aba_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

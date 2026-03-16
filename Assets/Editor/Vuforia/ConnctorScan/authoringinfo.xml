@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-10.8281 -3.2966 -7.2176 7.4629 0.5928 4.5553" area="20" targetId="e412efe2e00840ac839359e3a3461918" name="ConnctorScan" pathAuthoring="e412efe2e00840ac839359e3a3461918_authoring.glb" pathOcclusion="e412efe2e00840ac839359e3a3461918_occlusion.3dt" pathNavMesh="e412efe2e00840ac839359e3a3461918_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

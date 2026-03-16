@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-69.0104 -6.9160 -61.6767 -51.1018 -2.1282 -46.7484" area="42" targetId="f2511f8c60d844c189a6b5bc9323f66f" name="StudyRoom" pathAuthoring="f2511f8c60d844c189a6b5bc9323f66f_authoring.glb" pathOcclusion="f2511f8c60d844c189a6b5bc9323f66f_occlusion.3dt" pathNavMesh="f2511f8c60d844c189a6b5bc9323f66f_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

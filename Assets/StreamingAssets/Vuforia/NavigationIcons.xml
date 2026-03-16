@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="newHCI" size="1.024000 1.024000" />
+    <ImageTarget name="sikora" size="0.430000 0.302124" />
+  </Tracking>
+</QCARConfig>

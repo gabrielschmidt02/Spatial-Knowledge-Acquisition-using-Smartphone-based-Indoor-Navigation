@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-6.9520 -3.5124 -0.4955 20.7893 1.4724 20.0532" area="50" targetId="2a377fe31a644e108e4e2d8f6ef8f460" name="HallwaySikoraPart2" pathAuthoring="2a377fe31a644e108e4e2d8f6ef8f460_authoring.glb" pathOcclusion="2a377fe31a644e108e4e2d8f6ef8f460_occlusion.3dt" pathNavMesh="2a377fe31a644e108e4e2d8f6ef8f460_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

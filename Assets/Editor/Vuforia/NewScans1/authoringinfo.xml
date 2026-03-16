@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="102.1849 -47.2916 54.3667 121.2610 -42.8449 70.1199" area="56" targetId="8a65476bb70c476a97b8852fb0baacde" name="NewScans1" pathAuthoring="8a65476bb70c476a97b8852fb0baacde_authoring.glb" pathOcclusion="8a65476bb70c476a97b8852fb0baacde_occlusion.3dt" pathNavMesh="8a65476bb70c476a97b8852fb0baacde_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

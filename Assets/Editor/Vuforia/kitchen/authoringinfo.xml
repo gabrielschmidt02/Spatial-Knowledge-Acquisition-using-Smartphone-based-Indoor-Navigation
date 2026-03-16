@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-63.4284 -6.0187 -58.1586 -48.4695 0.1388 -46.9908" area="26" targetId="972c5e67d35c41dd83ebe032c37da681" name="kitchen" pathAuthoring="972c5e67d35c41dd83ebe032c37da681_authoring.glb" pathOcclusion="972c5e67d35c41dd83ebe032c37da681_occlusion.3dt" pathNavMesh="972c5e67d35c41dd83ebe032c37da681_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

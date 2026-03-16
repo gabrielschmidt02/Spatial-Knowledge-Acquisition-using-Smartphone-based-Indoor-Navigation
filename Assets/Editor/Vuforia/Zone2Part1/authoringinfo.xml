@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-42.4100 -4.3528 -45.5609 7.1679 1.5834 6.0297" area="164" targetId="106448a1ef834dd780f070e59e760e7f" name="Zone2Part1" pathAuthoring="106448a1ef834dd780f070e59e760e7f_authoring.glb" pathOcclusion="106448a1ef834dd780f070e59e760e7f_occlusion.3dt" pathNavMesh="106448a1ef834dd780f070e59e760e7f_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="28.9693 -3.9304 7.4239 41.2377 0.3161 16.1028" area="10" targetId="c4af776cd161479cb82aab9ad40c7cb5" name="Connector2" pathAuthoring="c4af776cd161479cb82aab9ad40c7cb5_authoring.glb" pathOcclusion="c4af776cd161479cb82aab9ad40c7cb5_occlusion.3dt" pathNavMesh="c4af776cd161479cb82aab9ad40c7cb5_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

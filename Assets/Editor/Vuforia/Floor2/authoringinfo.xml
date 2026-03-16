@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-12.3106 -6.0089 -39.3513 43.6216 2.0692 14.3652" area="185" targetId="a8b44f644faf4884a10a1f8ff8c9c418" name="Floor2" pathAuthoring="a8b44f644faf4884a10a1f8ff8c9c418_authoring.glb" pathOcclusion="a8b44f644faf4884a10a1f8ff8c9c418_occlusion.3dt" pathNavMesh="a8b44f644faf4884a10a1f8ff8c9c418_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

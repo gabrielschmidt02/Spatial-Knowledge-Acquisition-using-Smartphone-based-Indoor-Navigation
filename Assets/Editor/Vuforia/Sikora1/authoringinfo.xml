@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-0.6760 -4.0876 -51.7683 26.1181 1.3316 -1.4964" area="134" targetId="066b3eb0152247f698889ed57c9af973" name="Sikora1" pathAuthoring="066b3eb0152247f698889ed57c9af973_authoring.glb" pathOcclusion="066b3eb0152247f698889ed57c9af973_occlusion.3dt" pathNavMesh="066b3eb0152247f698889ed57c9af973_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

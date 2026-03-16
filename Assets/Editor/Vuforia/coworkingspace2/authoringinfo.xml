@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-77.6719 -5.4731 -65.7797 -60.9557 -0.9283 -50.8269" area="53" targetId="fd73da4951a34eb08d57fd36d13199e6" name="coworkingspace2" pathAuthoring="fd73da4951a34eb08d57fd36d13199e6_authoring.glb" pathOcclusion="fd73da4951a34eb08d57fd36d13199e6_occlusion.3dt" pathNavMesh="fd73da4951a34eb08d57fd36d13199e6_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>

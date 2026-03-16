@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<QCARInfo>
+    <TargetSet version="3.4">
+        <AreaTarget version="5.2" bbox="-4.6229 -6.1608 -5.7236 25.9225 1.9914 20.7356" area="133" targetId="dd8a548e3d184973bee2f2430650d0bf" name="HallwayStretch1" pathAuthoring="dd8a548e3d184973bee2f2430650d0bf_authoring.glb" pathOcclusion="dd8a548e3d184973bee2f2430650d0bf_occlusion.3dt" pathNavMesh="dd8a548e3d184973bee2f2430650d0bf_navmesh.glb" cloudTarget="false" />
+    </TargetSet>
+</QCARInfo>
